@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa para Contagem de Salário</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Contagem de Salário</h2>
+    
+    <div class="form-group">
+        <label for="funcionario">Nome do funcionário:</label>
+        <input type="text" id="funcionario" placeholder="Digite o primeiro nome">
+    </div>
+    
+    <div class="form-group">
+        <label for="valor_salario">Salário fixo (R$):</label>
+        <input type="number" id="valor_salario" placeholder="Ex: 2000">
+    </div>
+    
+    <div class="form-group">
+        <label for="valor_vendas">Valor das vendas do mês (R$):</label>
+        <input type="number" id="valor_vendas" placeholder="Ex: 5000">
+    </div>
+    
+    <div class="form-group">
+        <label for="taxas_de_vendas">Porcentagem da taxa de comissão (%):</label>
+        <input type="number" id="taxas_de_vendas" placeholder="Ex: 5">
+    </div>
+    
+    <button onclick="calcularSalario()">Calcular Salário Total</button>
+    
+    <div id="resultado" class="resultado"></div>
+</div>
+
+<script src="contagem.js"></script>
+
+</body>
+</html>
